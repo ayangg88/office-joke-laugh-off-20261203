@@ -1,4 +1,4 @@
-"""Write the office joke entry."""
+"""Write the exact UTF-8 entry without a trailing newline."""
 
 import os
 from pathlib import Path
